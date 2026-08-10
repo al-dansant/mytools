@@ -1,3 +1,3 @@
 # mytools
 
-Conta universitária para fins educativos. bla
+Conta universitária para fins educativos.
